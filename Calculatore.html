@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CalculatApp</title>
+    <link rel="stylesheet" href="Calculatore.css" >
+</head>
+<body>
+    <header>
+        
+    </header>
+    <main>
+        <div id="calculator">
+                    
+            <input type="text" id="display" readonly value="">
+            <div id="buttons">
+
+                <!--we type text -->
+                <button onclick="onDisplay('1')">1</button>
+                <button onclick="onDisplay('2')">2</button>
+                <button onclick="onDisplay('3')">3</button>
+                <button onclick="onDisplay('-')" class="theColor">-</button>
+                <button onclick="onDisplay('4')">4</button>
+                <button onclick="onDisplay('5')">5</button>
+                <button onclick="onDisplay('6')">6</button>
+                <button onclick="onDisplay('+')" class="theColor">+</button>
+                <button onclick="onDisplay('7')">7</button>
+                <button onclick="onDisplay('8')">8</button>
+                <button onclick="onDisplay('9')">9</button>
+                <button onclick="onDisplay('*')" class="theColor">*</button>
+                <button onclick="onDisplay('0')">0</button>
+                <button onclick="onDisplay('.')">.</button>
+                <button onclick="calculate()">=</button>
+                <button onclick="onDisplay('/')" class="theColor">/</button> 
+                <button onclick="clearDisplay()">C</button> 
+            
+            </div>
+        </div>
+
+    </main>
+    <footer>
+        <script src="Calculatore.js"></script>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,68 @@
+/* body {
+            font-family: 'Courier New', Courier, monospace;
+            text-align: center;
+            font-size: 22px;
+            background-color: #f0f0f0;
+            justify-content: center;
+            align-items: center;
+
+        }*/
+        body {
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        #calculator {
+            /*width: 500px;
+            margin: 50px auto;
+            background-color:  rgb(23, 22, 22);
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            padding: 20px;8*/
+            max-width: 500px;
+            overflow: hidden;
+            border-radius: 10px;
+            border: none;
+            background-color:  rgb(23, 22, 22);
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        #display {
+            width: 100%;
+            padding: 15px;
+            background-color: rgb(77, 73, 73);
+            text-align: left;
+            
+            border: none;
+            font-size: 2rem;
+        }
+        
+        #buttons {
+            display: grid;
+            grid-template-columns:repeat(4,1fr);
+            gap: 10px;
+            padding: 20px;
+        }
+        button {
+            width: 100px;
+            height: 80px;
+            border-radius: 50px;
+            border: none;
+            background-color: #302d2d;
+            color: aliceblue;
+            font-size: 3rem;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: rgb(91, 172, 172);
+            color: #000;
+        }
+        .theColor {
+            background-color: rgb(235, 217, 22);
+            color: #000;
+        }
+        .theColor:hover {
+            background-color: #9f5151;
+            color: aliceblue;
+        }
